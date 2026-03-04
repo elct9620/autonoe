@@ -90,7 +90,7 @@ jobs:
           sha256sum "${{ steps.filename.outputs.name }}" > "${{ steps.filename.outputs.name }}.sha256"
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: cloud-image
           path: ${{ steps.filename.outputs.name }}*
