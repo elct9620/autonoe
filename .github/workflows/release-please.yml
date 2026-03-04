@@ -52,7 +52,7 @@ jobs:
       contents: write
     steps:
       - name: Download all platform artifacts
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           pattern: binary-*
           path: dist
@@ -81,7 +81,7 @@ jobs:
       contents: write
     steps:
       - name: Download cloud image artifact
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: cloud-image
           path: dist
